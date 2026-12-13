@@ -2,10 +2,9 @@
 
 ## Overview:
 
-This is a small Java Swing program for cataloguing the books and magazines you own. You can record the new items, look them up, fix the mistakes, lend them out and take them off the list. I made it as the final project for CSIT227 to practice object-oriented programming in a real GUI.
-
 - **Name:** Michaela Ebrado
 - **Section and Course:** G7 CSIT227
+This is a small Java Swing program for cataloguing the books and magazines you own. You can record the new items, look them up, fix the mistakes, lend them out and take them off the list. I made it as the final project for CSIT227 to practice object-oriented programming in a real GUI.
 
 ## Preview:
 

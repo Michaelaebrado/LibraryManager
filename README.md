@@ -1,4 +1,4 @@
-# Library Manager
+# Personal Library Manager
 
 ## Overview:
 

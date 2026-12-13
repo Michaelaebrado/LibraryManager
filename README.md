@@ -99,7 +99,7 @@ Here's what I learned that during my time and trial and errors:
 Abstract LibraryItem. getDetails and getType. = abstraction.
 Inheritance. Book and Magazine extend from LibraryItem and have their own fields.
 Encapsulation. Private fields and setters. They prevent invalid setting.
-Polymorphism. When it double click on a row it calls getDetails on a reference to LibraryItem. It will then just execute the right sub class version.
+Polymorphism. When it double click on a row it calls getDetails on a reference to LibraryItem. It will then just --execute the right sub class version.
 Borrowable interface implemented for LibraryItem so that I can use the same borrow and return code for book and Magazine.
 If I had more time I would just add due date for borrowed items. I could also display overdue ones in a different color.
 This project was a lot of trials and errors for me. It was kinda frustrating at times, working through all the problems and getting it to work and it helped me to understand my code.

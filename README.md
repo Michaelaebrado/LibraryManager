@@ -4,7 +4,7 @@
 
 This is a small Java Swing program for cataloguing the books and magazines you own. You can record new items, look them up, fix mistakes, lend them out and take them off the list. I made it as the final project for CSIT227 to practice object-oriented programming in a real GUI.
 
-- **Name:** Michaela S. Ebrado
+- **Name:** Michaela Ebrado
 - **Section:** G7
 - **Course:** CSIT227
 

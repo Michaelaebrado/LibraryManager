@@ -1,17 +1,15 @@
 # Personal Library Manager
 
-## Overview
+## Overview:
 
 This is a small Java Swing program for cataloguing the books and magazines you own. You can record the new items, look them up, fix the mistakes, lend them out and take them off the list. I made it as the final project for CSIT227 to practice object-oriented programming in a real GUI.
 
 - **Name:** Michaela Ebrado
-- **Section:** G7
-- **Course:** CSIT227
+- **Section and Course:** G7 CSIT227
 
-## Preview
+## Preview:
 
 ![Main window of the app](docs/screenshot.png)
-
 ![Class diagram](docs/uml.png)
 
 ## What the App Does:

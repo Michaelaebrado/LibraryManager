@@ -31,7 +31,7 @@
 
 ## Getting Started:
 
-You need JDK 17 or newer. IntelliJ IDEA is convenient but not required.
+All you need JDK 17 or newer. IntelliJ IDEA is convenient but not required.
 
 **Using IntelliJ IDEA:**
 
